@@ -1,5 +1,7 @@
 # Inventarverwaltungssystem - Projektdokumentation
 
+> ⚠️ **This project is no longer maintained.** No further updates, bug fixes, or support will be provided.
+
 ## Projektziel
 Das Ziel dieses Projekts ist die Entwicklung eines Inventarverwaltungssystems mit einer grafischen Benutzeroberfläche. Das System ermöglicht:
 - Erfassung und Verwaltung von Lagerbeständen
